@@ -23,3 +23,6 @@ DOCKERFILE/docker-compose.yml 파일을 수정합니다.<br><br>
 ![image](https://github.com/user-attachments/assets/967768f3-1692-4de8-a492-139ebb0bf83e)<br>
 새로운 컨테이너의 /src/app.py에 명시했던 포트번호를 지정해줍니다.
 
+# 짠!
+![image](https://github.com/user-attachments/assets/964792c9-bfd5-4fcb-a04f-350f02e91ad8)
+
